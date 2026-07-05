@@ -1,0 +1,12 @@
+{
+  "name": "supabase-guard",
+  "version": "0.1.0",
+  "description": "用 anon key 掃 Supabase 資料庫敏感外洩(RLS/欄位授權漏鎖)+ pre-push hook 紅燈擋部署。任何前端直連 Supabase 的專案換掉該鎖清單就能用。",
+  "main": "index.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": [],
+  "author": "Jeffrey0117",
+  "license": "MIT"
+}
